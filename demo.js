@@ -1,0 +1,1 @@
+console.log("Hey there I am Jalvir embarking on a journey to become AI engineer");
